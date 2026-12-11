@@ -1,0 +1,10 @@
+Here are 3 recurring themes identified from the reviews:
+
+1. **monetization_pressure**
+   - Refers to complaints or mentions regarding excessive ads, aggressive in-app purchases, and efforts to nickel-and-dime players.
+
+2. **gameplay_enjoyment**
+   - Encompasses overall player sentiment about whether the game is interesting, exciting, and fun to play.
+
+3. **strategic_challenge**
+   - Relates to comments about level difficulty, the need for proper tactics to win, and managing in-game progression.
