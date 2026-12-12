@@ -1,5 +1,6 @@
 # COMM158_Final_Project
-This is for final project "What Do Players Say About Mobile Games?"
+# "What Do Players Say About Mobile Games?"
+This is for the Comm158 final project "What Do Players Say About Mobile Games?"
 
 contributions:
 Xun Fan did step1-step8 in the notebook
